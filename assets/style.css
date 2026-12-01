@@ -1,0 +1,75 @@
+/* Nashville Menu Directory — shared styles. Plain CSS, no build step. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #222;
+  background: #fdfbf7;
+  line-height: 1.6;
+}
+a { color: #8a4b1f; }
+a:hover { color: #5f3413; }
+header.site {
+  background: #2e2118;
+  color: #fdfbf7;
+  padding: 1rem 1.25rem;
+}
+header.site a { color: #fdfbf7; text-decoration: none; }
+header.site .brand { font-size: 1.4rem; font-weight: bold; }
+header.site nav { font-size: 0.9rem; margin-top: 0.25rem; }
+header.site nav a { color: #e8d9c4; margin-right: 0.6rem; }
+header.site nav a:hover { color: #fff; }
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0.2rem 0 0.5rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.5rem; border-bottom: 2px solid #e8d9c4; padding-bottom: 0.25rem; }
+h3 { font-size: 1.1rem; margin: 1.25rem 0 0.25rem; }
+.breadcrumb { font-size: 0.85rem; color: #666; margin-bottom: 0.5rem; }
+.breadcrumb a { color: #666; }
+.meta { font-size: 0.95rem; color: #555; }
+.meta p { margin: 0.2rem 0; }
+.tags { margin: 0.75rem 0; }
+.tag {
+  display: inline-block;
+  background: #f0e6d8;
+  color: #5f3413;
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.85rem;
+  margin: 0 0.35rem 0.35rem 0;
+}
+.menu-section ul { list-style: none; padding: 0; margin: 0.25rem 0 1rem; }
+.menu-section li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px dotted #d8cbb8;
+}
+.menu-section li .item { flex: 1; }
+.menu-section li .desc { display: block; font-size: 0.88rem; color: #666; }
+.menu-section li .price { white-space: nowrap; font-weight: bold; }
+.price-missing { font-size: 0.85rem; color: #888; font-style: italic; }
+.verified {
+  margin-top: 2rem;
+  padding: 0.75rem 1rem;
+  background: #f0e6d8;
+  border-left: 4px solid #8a4b1f;
+  font-size: 0.9rem;
+}
+ul.plain, ol.plain { padding-left: 1.25rem; }
+ul.plain li { margin: 0.3rem 0; }
+footer.site {
+  border-top: 1px solid #e8d9c4;
+  padding: 1.5rem 1.25rem 2.5rem;
+  font-size: 0.85rem;
+  color: #777;
+  text-align: center;
+}
+@media (max-width: 560px) {
+  h1 { font-size: 1.5rem; }
+  main { padding: 1rem 1rem 2rem; }
+}
